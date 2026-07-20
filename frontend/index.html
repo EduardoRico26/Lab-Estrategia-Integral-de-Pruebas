@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Orders - ARSW Testing Lab</title>
+</head>
+<body>
+  <h1>Pedidos</h1>
+
+  <section>
+    <h2>Crear pedido</h2>
+    <label>
+      Cliente
+      <input data-testid="customer-id" type="text" />
+    </label>
+    <label>
+      Total
+      <input data-testid="order-total" type="number" />
+    </label>
+    <button data-testid="create-order">Crear pedido</button>
+    <p>Estado: <span data-testid="order-status"></span></p>
+    <p data-testid="order-error" style="color: red;"></p>
+  </section>
+
+  <section>
+    <h2>Consultar pedido</h2>
+    <label>
+      Id del pedido
+      <input data-testid="search-id" type="text" />
+    </label>
+    <button data-testid="search-order">Buscar</button>
+    <p>Cliente: <span data-testid="search-customer"></span></p>
+    <p>Estado: <span data-testid="search-status"></span></p>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
